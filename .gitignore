@@ -1,0 +1,7 @@
+# dotfiles (harrycoll7) local ignores
+.idea/
+.cache/
+dist/
+.env.local
+.DS_Store
+*.local
